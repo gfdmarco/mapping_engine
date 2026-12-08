@@ -1,0 +1,12 @@
+# simulador baixado pelo instalar.sh
+fsds-v2.2.0-linux/
+fsds-v2.2.0-linux.tmp/
+.download/
+*.zip
+*.part
+
+__pycache__/
+*.pyc
+
+.claude/settings.json
+.claude/settings.local.json
